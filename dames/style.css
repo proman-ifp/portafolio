@@ -1,0 +1,86 @@
+.taulell{  
+    background-color: ivory;
+    height: 800px;
+    width: 800px;
+    margin: auto;
+    border: 10px maroon solid;
+}
+
+.filera{
+    height: 100px;
+    background-color: red;
+    font-size: 0px;
+}
+
+.casella{
+    background-color: black;
+    height: 80px;
+    width: 80px;
+    display: inline-block;
+    padding: 10px;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+}
+
+.casella:nth-child(2n){
+    background-color: white;
+}
+
+.filera:nth-child(2n){
+    background-color: black;   
+}
+
+.filera:nth-child(odd) .casella:nth-child(odd){
+    background: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+} 
+
+.filera:nth-child(odd) .casella:nth-child(even){
+    background: black;
+    background-image: linear-gradient(45deg, #444, #000);
+} 
+
+.filera:nth-child(even) .casella:nth-child(odd){
+    background: black;
+    background-image: linear-gradient(45deg, #444, #000);
+} 
+
+.filera:nth-child(even) .casella:nth-child(even){
+    background: white;
+    background-image: linear-gradient(45deg, white 30%, grey 100%);
+} 
+
+.fitxa{
+    width: 80px;
+    height: 80px;
+    background: green;
+    background-image: radial-gradient(green 50%, yellowgreen 100%);
+    border-radius: 50%;
+    box-shadow: 0px 0px 3px grey, 
+            inset -5px -5px 5px black;
+}
+.fitxa:hover{
+    position: relative;
+    top: 200px;
+}
+
+/* es lo mismo que abajo pero abajo esta comprimido
+.filera:nth-child(1) .fitxa{
+    background-color: yellow;}
+.filera:nth-child(2) .fitxa{
+    background-color: yellow;}
+
+
+.filera:nth-child(1) .fitxa, .filera:nth-child(2) .fitxa{
+    background-color: pink;
+}
+*/
+
+.filera:nth-child(n+7) .fitxa{
+    background: violet;
+    background-image: radial-gradient(violet 50%, purple 100%);
+}
+
+.filera:nth-child(n+7) .fitxa:hover{
+   position: relative;
+   top:-200px;
+}

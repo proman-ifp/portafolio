@@ -1,0 +1,341 @@
+body{
+    margin: 0px;
+    font-family: "Noto Sans", sans-serif; 
+    font-size: 14px;
+ }   
+
+.cap {
+    height: 167px;
+}
+
+.stories {
+    padding: 35px;
+    text-align: center;
+}
+
+
+.foto {
+    height: 83px;
+    width: 83px;
+    border-radius: 50%;
+    background-size: 100%;
+    position:relative;
+}
+
+.foto:before {
+    content:"";
+    display: block;
+    height: 89px;
+    width: 89px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    z-index: -1;
+}
+
+.foto:after {
+    content:"";
+    display: block;
+    height: 95px;
+    width: 95px;
+    border-radius: 50%;
+    background: conic-gradient(red, blue, yellow, red);
+    position: absolute;
+    top: -6px;
+    left: -6px;
+    z-index: -2;
+}
+
+.nom {
+    width: 83px;
+    height: 24px;
+    line-height: 24px;
+    text-align: center;
+}
+
+.people {
+    height: 107px;
+    width: 83px;
+    display: inline-block;
+    margin: 0 18px;
+    opacity: 70%;
+}
+
+.people:hover {
+    opacity: 100%;
+}
+
+.paula{
+    background-image: url(../img/stories/19paula.jpg);
+}
+
+.cristina {
+    background-image: url(../img/stories/02cristina.jpg);
+}
+
+.marta {
+    background-image: url(../img/stories/20marta.jpg);
+    background-position: 20% 10%;
+}
+
+.noa{
+    background-image: url(../img/stories/18noa.jpg);
+}
+
+.max {
+    background-image: url(../img/stories/08max.jpg);
+    background-position: 10% 10%;
+}
+
+.naroa {
+    background-image: url(../img/stories/01naroa.jpg);
+}
+
+.daniela {
+    background-image: url(../img/stories/22daniela.jpg);
+    background-position: 10% 10%;
+}
+
+.natalia {
+    background-image: url(../img/stories/03natalia.jpg);
+}
+
+.pedro {
+    background-image: url(../img/stories/06pedro.jpg);
+    background-position: 20% 20%;
+}
+
+.entrades {
+    width: 1710px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.entrada {
+    height: 624px;
+    width: 536px;
+    margin: 17px;
+    float: left;
+}
+
+.imatge {
+    width: 536px;
+    height: 536px;
+}
+
+
+.info {
+    height: 58px;
+    width: 506px;
+    padding: 15px;
+}
+
+.e01 .imatge {
+     background-image: url(../img/ifpagram_13.jpg);
+}
+
+.e02 .imatge {
+    background-image: url(../img/ifpagram_15.jpg);
+}
+
+.e03 .imatge {
+    background-image: url(../img/ifpagram_17.jpg);
+}
+
+.e04 .imatge {
+    background-image: url(../img/ifpagram_22.jpg);
+}
+
+.e05 .imatge {
+    background-image: url(../img/ifpagram_23.jpg);
+}
+
+.e06 .imatge {
+    background-image: url(../img/ifpagram_24.jpg);
+}
+
+.e07 .imatge {
+    background-image: url(../img/ifpagram_28.jpg);
+}
+
+.e08 .imatge {
+    background-image: url(../img/ifpagram_29.jpg);
+}
+
+.e09 .imatge {
+    background-image: url(../img/ifpagram_30.jpg);
+}
+
+.autor {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;  
+    float: left;  
+}
+
+.e01 .autor {
+    background-image: url(../img/stories/19paula.jpg);
+    background-size: cover;
+
+}
+
+.e02 .autor {
+    background-image: url(../img/stories/02cristina.jpg);
+    background-size: cover;
+}
+
+.e03 .autor {
+    background-image: url(../img/stories/20marta.jpg);
+    background-size: cover;
+}
+
+.e04 .autor {
+    background-image: url(../img/stories/18noa.jpg);
+    background-size: cover;
+}
+
+.e05 .autor {
+    background-image: url(../img/stories/08max.jpg);
+    background-size: cover;
+}
+
+.e06 .autor {
+    background-image: url(../img/stories/01naroa.jpg);
+    background-size: cover;
+}
+
+.e07 .autor {
+    background-image: url(../img/stories/22daniela.jpg);
+    background-size: cover;
+}
+
+.e08 .autor{
+    background-image: url(../img/stories/03natalia.jpg);
+    background-size: cover;
+}
+
+.e09 .autor {
+    background-image: url(../img/stories/06pedro.jpg);
+    background-size: cover;
+}
+ .esquerra {
+    height: 58px;
+    width: 50%;
+    text-align: bottom;
+    float: left;
+ }
+
+ .dreta {
+    height: 58px;
+    width: 50%;
+    float: left;
+ }
+
+ .nomautor {
+    margin: 0px 0px 0px 56px;
+    height: 28px;
+    font-weight: bold;
+}
+
+ .horapubli {
+    margin: 0px 0px 0px 56px;
+    height: 28px;
+    color: rgb(107, 104, 104);
+ }
+
+ .hamburguesa {
+    width: 18px;
+    height: 28px;
+    float: right;
+    text-align: center;
+    line-height: 28px;
+ }
+
+ .like {
+    width: 28px;
+    height: 28px;
+    float: right;
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 26px;
+}
+
+.hits {
+    width: 100px;
+    height: 28px;
+    float: right;
+    text-align: right;
+    margin: 0px 5px 0px 0px;
+    line-height: 28px;
+} 
+
+.principal {
+    height: 28px;
+    width: 200px;
+    margin: auto;
+    font-size: 0;
+}
+
+.principal li {
+    width: 26px;
+    height: 26px;
+    margin: 1px 12px;
+    display: inline-block;
+}
+
+.home {
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 1px;
+}
+
+.search {
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 130px;
+}
+
+.reels {
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 78px;
+}
+
+.activity {
+    background-image: url(../img/ifpagram_05.jpg);
+    background-size: cover;
+    background-position: 28px;
+}
+
+input {
+  visibility: hidden;
+}
+
+#agradador {
+  margin: 32px 0 0;
+  width: 16px;
+  height: 16px;
+  position: relative;
+  background: url(https://i.etsystatic.com/67159151/r/il/0449ea/8317625870/il_1588xN.8317625870_5xon.jpg);
+  background-size: 16px 16px;
+}
+
+#agradador label {
+  display: block;
+  width: 16px;
+  height: 16px;
+  visibility: visible;
+  position:absolute;
+  top: 0; 
+  left: 0;
+  cursor: pointer;
+  opacity: 0;
+  background: url(https://upload.wikimedia.org/wikipedia/commons/8/86/A_perfect_SVG_heart.svg);
+  background-size: 16px 16px;
+}
+
+#agradador input:checked+label {
+  opacity: 1;
+}

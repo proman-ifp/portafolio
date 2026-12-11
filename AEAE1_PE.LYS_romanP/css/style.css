@@ -1,0 +1,99 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #222;
+}
+.cap {
+    background: black;
+    height: 50px;
+    color: #FFF;
+}
+
+.imatge {
+    background-image: url(../img/logo.png);
+    background-size: cover;
+    width: 20px;
+    height: 20px;
+}
+
+.titol {
+    color: #FFF;
+    font-weight: bold;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.peli1 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+
+.peli2 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+
+.peli3 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli4 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+
+.peli5 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli6 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli7 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli8 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli9 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli10 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli11 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+.peli12 {
+    color: #CCC;
+    float: left;
+    margin: 20px;
+}
+
+.h2 {
+    font-size: 14px;
+    color: #CCC;
+
+}
+
+.p {
+    font-size: 11px;
+    color: #CCC;
+}
+
